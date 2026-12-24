@@ -115,6 +115,45 @@ A pie chart can show each of the top five countries' *share of the sum of their 
 - Communicating findings clearly
 - Organizing a project for GitHub
 
+## 📸 Screenshots of Project Output
+
+Below are the screenshots showing the results of my World Happiness Report 2019 Data Analysis project.
+
+### Screenshot 1
+![Project Output 1](https://github.com/user-attachments/assets/bae4511e-15b4-4500-93be-2b595b6f8af5)
+
+### Screenshot 2
+![Project Output 2](https://github.com/user-attachments/assets/7de1c4e5-c86c-4c73-bc27-d868c5bf6704)
+
+### Screenshot 3
+![Project Output 3](https://github.com/user-attachments/assets/b98d7189-0deb-431d-97d3-78f61b71e61b)
+
+### Screenshot 4
+![Project Output 4](https://github.com/user-attachments/assets/ceab8331-f97b-4899-a94e-fb6a354f087e)
+
+### Screenshot 5
+![Project Output 5](https://github.com/user-attachments/assets/588fa170-87dd-43e3-907d-d5a1c2799e04)
+
+### Screenshot 6
+![Project Output 6](https://github.com/user-attachments/assets/74da0d62-3440-458b-9b17-2704fa9201b9)
+
+### Screenshot 7
+![Project Output 7](https://github.com/user-attachments/assets/fabe3f77-f7eb-47ff-8cbd-6789d58ba2f1)
+
+### Screenshot 8
+![Project Output 8](https://github.com/user-attachments/assets/ed44cb06-2465-44f2-bea1-2880db3371e8)
+
+### Screenshot 9
+![Project Output 9](https://github.com/user-attachments/assets/894fb95b-c317-4a0c-971a-5b60cde1ae87)
+
+### Screenshot 10
+![Project Output 10](https://github.com/user-attachments/assets/1e42a529-e03e-4feb-a4b6-9473ef180254)
+
+### Screenshot 11
+![Project Output 11](https://github.com/user-attachments/assets/426654b9-1337-449b-a635-f0a5a9cc7f52)
+
+
+
 
 ##  Data Source and Attribution
 
