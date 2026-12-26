@@ -43,7 +43,7 @@ The original file includes an overall rank, a country or region name, a happines
 
 > These indicator columns reflect the measures provided by the dataset. They should not be interpreted as raw GDP amounts or life expectancy in years without checking the dataset documentation.
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 | Tool | Purpose |
 | --- | --- |
